@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@sap/hana-client": "^2.25.29",
+    "cors": "^2.8.5",
+    "haversine-distance": "^1.2.4"
+  }
+}
